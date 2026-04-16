@@ -13,16 +13,16 @@ export interface Event {
 export const events: Event[] = [
   {
     id: "evt-101",
-    title: "Midnight Synergy",
+    title: "The Orchestra",
     date: "2026-08-14T22:00:00Z",
     location: "Neon Arena, Cyber City",
     imageUrl:
-      "https://images.unsplash.com/photo-1540039155732-d6824b5ce16b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1519683109079-d5f539e1542f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     price: 120.0,
     availableTickets: 50,
     description:
-      "Experience the ultimate electronic dance music festival featuring top DJs from around the globe. Immersive visuals and massive soundscapes await.",
-    tags: ["EDM", "Festival", "18+"],
+      "Experience the magic of live music with our orchestra performance. Featuring classical masterpieces and contemporary hits, this concert is a must-see for music lovers.",
+    tags: ["Orchestra", "Classical", "Live Music"],
   },
   {
     id: "evt-102",

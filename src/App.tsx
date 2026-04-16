@@ -1,10 +1,17 @@
 import { Routes, Route } from 'react-router-dom';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
-import { Home } from './pages/Home';
-import { EventDetails } from './pages/EventDetails';
-import { Queue } from './pages/Queue';
-import { Checkout } from './pages/Checkout';
+import { 
+  Home, 
+  EventDetails, 
+  Queue, 
+  Checkout, 
+  Festivals, 
+  VIPExperiences, 
+  Login, 
+  SignUp,
+  Profile
+} from './pages';
 
 function App() {
   return (
@@ -13,6 +20,11 @@ function App() {
       <main className="flex-grow pt-20">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/festivals" element={<Festivals />} />
+          <Route path="/vip" element={<VIPExperiences />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/signup" element={<SignUp />} />
+          <Route path="/profile" element={<Profile />} />
           <Route path="/event/:id" element={<EventDetails />} />
           <Route path="/queue/:id" element={<Queue />} />
           <Route path="/checkout/:id" element={<Checkout />} />

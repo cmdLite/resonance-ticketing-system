@@ -34,9 +34,11 @@ export const Home: React.FC = () => {
             Resonance is the world's most advanced ticketing system for extreme demand concerts. No bots, no crashes, just pure thrill.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-6">
-            <Button size="lg" className="px-10 h-16 text-lg glow-primary">
-              Explore Festivals
-            </Button>
+            <Link to="/festivals">
+              <Button size="lg" className="px-10 h-16 text-lg glow-primary w-full sm:w-auto">
+                Explore Festivals
+              </Button>
+            </Link>
             <Button size="lg" variant="outline" className="px-10 h-16 text-lg hover:border-white/20">
               How it Works
             </Button>
